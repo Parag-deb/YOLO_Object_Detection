@@ -1,1 +1,7 @@
 venv/
+images/
+my_model/
+crab_detection/im
+crab_detection/exp
+crab_detection/images
+crab_detection/my_model
